@@ -3,20 +3,8 @@ Welcome to the SGLI_L1 wiki!
 GCOM-C（しきさい）SGLIのL2 hdf5のファイルをgeotiffに変換し、ESPG4326に地図投影するプログラムです。  
 python3系とgdalがインストールされている環境であれば動くと思います。
 
-# 使い方 
-このあたりを編集して入力ファイルと出力ファイルの設定をします。   
-
-#ファイルパス  
-	input_dir='../'  
-
-
-#ファイル名  
-	input_file='madagascar.h5'  
-#ファイルパス  
-	output_file_path="./"  
-#ファイル名  
-	output_filename="madagascar_gcp.tif"  
-
+# 使い方  
+`python L1.py sgli_l1.h5 output_color.tif`
 
 ほかのバンドのを抜き出したい場合、  
 `#RGBの3バンドだけ抽出する`  
