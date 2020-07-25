@@ -10,5 +10,5 @@ L1のhdf5のファイルには位置情報も入っており、それを使え�
 プログラムではgcpを200ピクセルおきにとっていますが、100ピクセルおきに入れることもできます。  
 おそらく、gdalwarpコマンドを叩くより多くのGCPを扱える。ただし、処理に時間がかかるようになります。  
 
-![マダガスカル島西部の海岸](wiki/img/madagascar.gif)  
+![マダガスカル島西部の海岸](https://github.com/TTY6335/SGLI_L1/blob/master/img/madagascar.gif)  
 べた塗のものがopen street mapのマダガスカル島です。
