@@ -21,3 +21,9 @@ L1のhdf5のファイルには位置情報も入っており、それを使え�
 
 ![マダガスカル島西部の海岸](https://github.com/TTY6335/SGLI_L1/blob/master/img/madagascar.gif)  
 べた塗のものがopen street mapのマダガスカル島です。
+
+# 関連リンク
+[G-Poral](https://gportal.jaxa.jp/gpr/?lang=ja)  
+[気候変動観測衛星「しきさい」(GCOM-C) データ利用ハンドブック](https://gportal.jaxa.jp/gpr/assets/mng_upload/GCOM-C/GCOM-C_SHIKISAI_Data_Users_Handbook_jp.pdf)  
+[SGLI レベル1 プロダクト フォーマットガイド](https://gportal.jaxa.jp/gpr/assets/mng_upload/GCOM-C/SGLI_Level1_Product_Format_Description_jp.pdf)  
+L2プロダクトの処理は[こちら](https://github.com/TTY6335/SGLI_L2)
